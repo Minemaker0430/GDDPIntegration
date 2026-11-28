@@ -5,9 +5,6 @@
 * Improved Visuals of Recommended Levels
 * Fixed a few minor bugs
 
-Known Issues:
-* The "Reset" Buttons in the Mod Settings currently do not work, will fix them later.
-
 # v1.1.17
 
 * Fixed another visual bug

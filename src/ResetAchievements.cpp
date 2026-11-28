@@ -72,10 +72,13 @@ protected:
         m_button = CCMenuItemSpriteExtra::create(
             m_buttonSprite, this, menu_selector(ResetAchievementsSettingNode::onBtn)
         );
-            
-        this->getButtonMenu()->addChildAtPosition(m_button, Anchor::Center);
-        this->getButtonMenu()->setContentWidth(20);
-        this->getButtonMenu()->updateLayout();
+
+        auto menu = CCMenu::create();
+        menu->setPosition(108.f, 15.f);
+        menu->addChildAtPosition(m_button, Anchor::Center);
+        menu->setContentWidth(20);
+        menu->updateLayout();
+        this->getButtonMenu()->addChild(menu);
 
         // Remember to always call `updateState` at the end of your init!
         this->updateState(nullptr);
