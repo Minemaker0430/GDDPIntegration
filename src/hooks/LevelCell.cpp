@@ -148,7 +148,8 @@ class $modify(DemonProgression, LevelCell) {
 				if (!layer) return;
 
 				GJDifficultySprite* diffSpr = nullptr;
-				if (auto difficultyContainer = typeinfo_cast<CCNode*>(layer->getChildByID("difficulty-container"))) {
+				auto difficultyContainer = typeinfo_cast<CCNode*>(layer->getChildByID("difficulty-container"));
+				if (difficultyContainer) {
 					if (auto spr = difficultyContainer->getChildByID("difficulty-sprite")) {
 						diffSpr = typeinfo_cast<GJDifficultySprite*>(spr);
 					}
@@ -162,15 +163,6 @@ class $modify(DemonProgression, LevelCell) {
 				skillLayout->setAxisReverse(true);
 				skillMenu->setLayout(skillLayout, true, false);
 				skillMenu->setID("skillset-menu"_spr);
-				if (auto levelPlace = layer->getChildByID("level-place")) {
-					if (!levelPlace->isVisible()) skillMenu->setPosition({ 25.f, -12.f });
-					else skillMenu->setPosition({ 45.f, -12.f });
-					skillMenu->setScale(0.4f);
-				}
-				else {
-					skillMenu->setPosition({ diffSpr->getPositionX() + 32, diffSpr->getPositionY() + 6 });
-					skillMenu->setScale(0.5f);
-				}
 				skillMenu->setZOrder(42);
 				skillMenu->setContentSize({ 31.5f, 90.0f });
 				if (skillsets.size() >= 3) skillMenu->setAnchorPoint({ 0.7f, 0.5f });
@@ -200,6 +192,20 @@ class $modify(DemonProgression, LevelCell) {
 				}
 
 				skillMenu->updateLayout(false);
+
+				if (auto levelPlace = layer->getChildByID("level-index")) {
+					skillMenu->setPosition({ 45.f, -12.f });
+					skillMenu->setScale(0.4f);
+				}
+				else if (this->getContentHeight() <= 50.f) {
+					skillMenu->setPosition({ 25.f, -12.f });
+					skillMenu->setScale(0.4f);
+				}
+				else {
+					skillMenu->setPosition({ diffSpr->getPositionX() + 32.f, diffSpr->getPositionY() + 6.f });
+					skillMenu->setScale(0.5f);
+				}
+
 				layer->addChild(skillMenu);
 
 			}

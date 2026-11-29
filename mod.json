@@ -1,5 +1,5 @@
 {
-		"geode": "6.0.0",
+		"geode": "6.1.0",
 		"gd": {
 			"win": "2.2091",
 			"android": "2.2091",
@@ -49,7 +49,7 @@
 		],
 
 		"dependencies": {
-			"geode.node-ids": ">=1.23.3"
+			"geode.node-ids": ">=1.24.0"
 		},
 
 	"settings": {
