@@ -1,4 +1,8 @@
-# 1.1.18
+# v1.1.19
+
+* Fixed a very specific crash on LevelInfoLayer
+
+# v1.1.18
 
 * Bumped to Geode on 2.209
 * Added Showcase Buttons

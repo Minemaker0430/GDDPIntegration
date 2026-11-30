@@ -440,9 +440,10 @@ class $modify(DemonProgression, LevelInfoLayer) {
 		LevelInfoLayer::updateLabelValues();
 
 		if (Mod::get()->getSettingValue<bool>("enable-recommended-btn") && !Mod::get()->getSettingValue<bool>("custom-difficulty-faces")) {
-			auto diffSpr = typeinfo_cast<GJDifficultySprite*>(this->getChildByID("difficulty-sprite"));
-			if (diffSpr) {
-				diffSpr->getChildByID("recommended-menu")->setPosition(-5.f, 55.f);
+			if (auto diffSpr = typeinfo_cast<GJDifficultySprite*>(this->getChildByID("difficulty-sprite"))) {
+				if (auto recommendedMenu = typeinfo_cast<CCMenu*>(diffSpr->getChildByID("recommended-menu"))) {
+					recommendedMenu->setPosition(-5.f, 55.f);
+				}
 			}
 		}
 	}
