@@ -1,3 +1,7 @@
+# v1.1.20
+
+* Fixed several visual bugs
+
 # v1.1.19
 
 * Fixed a very specific crash on LevelInfoLayer

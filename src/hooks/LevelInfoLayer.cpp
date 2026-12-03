@@ -277,6 +277,8 @@ class $modify(DemonProgression, LevelInfoLayer) {
 					menu_selector(DemonProgression::openShowcase)
 				);
 				showcaseBtn->setID("showcase-btn");
+
+				xpMenu->setAnchorPoint({ 0.5f, 0.5f });
 				xpMenu->addChild(showcaseBtn);
 				xpMenu->updateLayout(false);
 			}

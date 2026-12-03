@@ -197,7 +197,7 @@ class $modify(DemonProgression, LevelCell) {
 					skillMenu->setPosition({ 45.f, -12.f });
 					skillMenu->setScale(0.4f);
 				}
-				else if (this->getContentHeight() <= 50.f) {
+				else if (this->m_compactView) {
 					skillMenu->setPosition({ 25.f, -12.f });
 					skillMenu->setScale(0.4f);
 				}
