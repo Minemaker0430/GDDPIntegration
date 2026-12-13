@@ -1,3 +1,7 @@
+# v1.1.22
+
+* Added a few missing sprites
+
 # v1.1.21
 
 * Added sprites for the 12 Demons of Christmas
