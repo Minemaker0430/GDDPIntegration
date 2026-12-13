@@ -1,3 +1,8 @@
+# v1.1.21
+
+* Added sprites for the 12 Demons of Christmas
+* Colored skill icons for 12DoC participants
+
 # v1.1.20
 
 * Fixed several visual bugs
